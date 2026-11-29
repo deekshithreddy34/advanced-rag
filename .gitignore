@@ -1,0 +1,23 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Local storage
+uploads/
+chroma_data/
+
+# IDE
+.vscode/

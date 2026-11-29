@@ -1,0 +1,45 @@
+{
+    "name": "Sample PDF Evaluation",
+    "description": "Basic retrieval evaluation for the sample PDF document",
+    "questions": [
+        {
+            "id": "q001",
+            "question": "Why was this sample PDF created?",
+            "expected_answer": "It was created for testing PDFObject.",
+            "category": "factual",
+            "relevant_pages": [
+                {
+                    "document_id": "00000000-0000-0000-0000-000000000000",
+                    "page_number": 1,
+                    "relevance": 3
+                }
+            ]
+        },
+        {
+            "id": "q002",
+            "question": "How many pages does the sample PDF contain?",
+            "expected_answer": "Three pages.",
+            "category": "factual",
+            "relevant_pages": [
+                {
+                    "document_id": "00000000-0000-0000-0000-000000000000",
+                    "page_number": 1,
+                    "relevance": 3
+                }
+            ]
+        },
+        {
+            "id": "q003",
+            "question": "What is the purpose of the PDF and what is its length?",
+            "expected_answer": "It was created for testing PDFObject and contains three pages.",
+            "category": "multi_part",
+            "relevant_pages": [
+                {
+                    "document_id": "00000000-0000-0000-0000-000000000000",
+                    "page_number": 1,
+                    "relevance": 3
+                }
+            ]
+        }
+    ]
+}
