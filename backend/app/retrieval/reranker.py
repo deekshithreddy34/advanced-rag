@@ -1,18 +1,22 @@
+from __future__ import annotations
+
 from functools import lru_cache
 from dataclasses import replace
+from typing import TYPE_CHECKING
 
 import numpy as np
-import torch
-
-from sentence_transformers import CrossEncoder
 
 from app.core.config import settings
 
 from app.retrieval.semantic import RetrievalResult
 
+if TYPE_CHECKING:
+    from sentence_transformers import CrossEncoder
 
 @lru_cache(maxsize=1)
 def get_reranker_model() -> CrossEncoder:
+    import torch
+    from sentence_transformers import CrossEncoder
 
     return CrossEncoder(
         settings.RERANK_MODEL,
